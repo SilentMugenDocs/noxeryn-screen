@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#151415">
+  <title>Page not found — Noxeryn Screen</title>
+  <style>
+    :root { color-scheme: dark; background: #151415; color: #f1ebea; font: 100%/1.6 system-ui, sans-serif; }
+    body { max-width: 36rem; margin: clamp(2rem, 8vw, 5rem) auto; padding-inline: 1rem; }
+    nav { display: flex; gap: .9rem; flex-wrap: wrap; }
+    nav a { display: inline-flex; align-items: center; min-height: 44px; }
+    a { color: #e3ba81; text-underline-offset: .23em; overflow-wrap: anywhere; }
+    a:focus-visible { outline: 2px solid #e3ba81; outline-offset: 4px; }
+    h1 { font-size: clamp(1.8rem, 6vw, 2.8rem); line-height: 1.18; }
+    footer { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid #373236; }
+    #ru { display: none; }
+    #ru:target { display: block; }
+    #ru:target ~ #en { display: none; }
+  </style>
+</head>
+<body>
+  <nav aria-label="Language / Язык"><a href="#en" lang="en">English</a><a href="#ru" lang="ru">Русский</a></nav>
+  <main>
+    <section id="ru" lang="ru">
+      <h1>Страница не найдена</h1>
+      <p>Проверьте адрес или вернитесь на главную страницу Noxeryn Screen.</p>
+      <nav aria-label="Продолжить"><a href="index-ru.html" data-recovery>На главную</a><a href="support-ru.html" data-recovery>Поддержка</a></nav>
+    </section>
+    <section id="en" lang="en">
+      <h1>Page not found</h1>
+      <p>Check the address or return to Noxeryn Screen.</p>
+      <nav aria-label="Continue"><a href="index.html" data-recovery>Back to home</a><a href="support.html" data-recovery>Support</a></nav>
+    </section>
+  </main>
+  <footer><a href="mailto:silentmugen.support@gmail.com">silentmugen.support@gmail.com</a></footer>
+  <script>
+    const projectPath = "noxeryn-screen";
+    const directories = location.pathname.split("/").slice(1, -1);
+    const projectDepth = directories[0]?.toLowerCase() === projectPath ? 1 : 0;
+    const prefix = location.protocol === "file:" ? "./" : "../".repeat(directories.length - projectDepth) || "./";
+
+    for (const link of document.querySelectorAll("[data-recovery]")) {
+      link.setAttribute("href", prefix + link.getAttribute("href"));
+    }
+
+    function updateLanguage() {
+      const russian = location.hash === "#ru";
+      document.documentElement.lang = russian ? "ru" : "en";
+      document.title = russian ? "Страница не найдена — Noxeryn Screen" : "Page not found — Noxeryn Screen";
+    }
+    addEventListener("hashchange", updateLanguage);
+    updateLanguage();
+  </script>
+</body>
+</html>

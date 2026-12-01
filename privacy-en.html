@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#151415">
+  <title>Privacy Policy — Noxeryn Screen</title>
+  <meta name="description" content="How Noxeryn Screen handles app settings, Android permissions, purchases, and diagnostic data.">
+  <link rel="alternate" hreflang="en" href="privacy-en.html">
+  <link rel="alternate" hreflang="ru" href="privacy-ru.html">
+  <link rel="alternate" hreflang="x-default" href="privacy-en.html">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html">Noxeryn Screen</a>
+      <nav class="languages" aria-label="Language">
+        <span lang="en" aria-current="page" aria-label="English">EN</span><a href="privacy-ru.html" lang="ru" hreflang="ru" aria-label="Русский">RU</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell main" id="main" tabindex="-1">
+    <header class="page-head"><h1>Privacy Policy</h1><p class="revision">For Noxeryn Screen 1.0.0. Updated <time datetime="2026-12-01">1 December 2026</time>.</p></header>
+    <div class="document-layout">
+      <nav class="toc" aria-label="Contents"><p>Contents</p><ul>
+        <li><a href="#contact">Developer and contact</a></li>
+        <li><a href="#settings">Settings kept on your device</a></li>
+        <li><a href="#android-permissions">Screen overlay and Android permissions</a></li>
+        <li><a href="#accessibility">Android Accessibility</a></li>
+        <li><a href="#purchases">Google Play purchases, subscriptions and SDKs</a></li>
+        <li><a href="#security">Data protection</a></li>
+        <li><a href="#retention">Retention and choices</a></li>
+        <li><a href="#website">Official website</a></li>
+      </ul></nav>
+      <article class="document">
+        <h2 id="contact">Developer and contact</h2><p>Silent Mugen develops Noxeryn Screen for Android (<code>com.noxeryn.screen</code>). For privacy questions or deletion requests, email <a href="mailto:silentmugen.support@gmail.com">silentmugen.support@gmail.com</a>.</p>
+          <h2 id="settings">Settings kept on your device</h2><p>The app keeps your dimming and filter settings, theme, language, schedules, and selected app profile settings in Android app storage. Profiles hold the selected app’s package identifier, its dimming level, and its enabled state. The app queries launchable apps to show the profile picker. It does not upload the list or maintain a history of the apps you open.</p>
+          <p>Android may back up or transfer those settings according to your device and account settings. The app excludes Accessibility consent and records used to recover system brightness from backup and device transfer. Managing or deleting Android backups is separate from clearing app storage.</p>
+          <h2 id="android-permissions">Screen overlay and Android permissions</h2><p>Standard dimming uses Android’s Display over other apps permission to draw the dimming layer, warm tint, and floating controls. An active session can run as a foreground service with notification controls. Schedules can use Android’s exact alarm access. The app may ask for permission to change system settings only to restore brightness from an earlier session. Its regular minimum brightness option changes window brightness temporarily.</p>
+          <h2 id="accessibility">Android Accessibility</h2><p>With your affirmative in-app consent and Android permission, the Accessibility service can draw the dimming layer over parts of the system interface such as the notification shade. With verified Pro access and enabled App Profiles during an active session, it uses foreground app package and Activity-class identifiers to select your preset. These identifiers are processed on the device. The service does not read screen contents, typed text, window trees or notification contents. It does not record your app-use history or send the observed identifiers to Silent Mugen.</p>
+          <p>You can decline or revoke consent under Settings → Permissions or turn the service off in Android. Standard dimming remains available with Android’s permission to display over other apps.</p>
+          <h2 id="purchases">Google Play purchases, subscriptions and SDKs</h2><p>Google Play provides localized offers and prices and processes payments, renewals, cancellations and refunds for the monthly and annual subscriptions and lifetime purchase. Google Play returns product information, purchase status and purchase tokens to the app to verify and restore Pro and acknowledge purchases. Purchase tokens are processed in memory and are not saved in the app’s persistent storage or written to its logs. The app does not receive your card details. When you open subscription management in Google Play, Google handles the request under its own policy. The Google Play SDK and its dependencies handle purchase and service data. The Billing SDK can send diagnostic events through Google DataTransport with Android, device, app version and network metadata. Noxeryn Screen has no developer-operated server, advertising SDK or developer analytics integration. <a href="https://policies.google.com/privacy">Google Privacy Policy</a></p>
+          <h2 id="security">Data protection</h2><p>Android app storage restricts access to local settings. Device backups follow your Android and Google account settings. The Billing diagnostic transport described above uses HTTPS. You can control Accessibility consent and remove saved profiles within the app.</p>
+          <h2 id="retention">Retention and choices</h2><p>Local settings are kept until you change or remove them, clear the app’s storage, or uninstall it. You can remove an individual profile in its editor. Android backups and purchase records are managed separately through Android and Google Play. The app does not create accounts.</p>
+          <p>If you contact support, Silent Mugen receives the email address and information you choose to send. The developer uses it to answer or resolve your request, limits access to support correspondence, and retains it as needed for support and applicable legal obligations. You may request deletion by email, subject to required retention. Please avoid sending payment credentials or sensitive device logs.</p>
+          <h2 id="website">Official website</h2><p>This website has no sign-in, contact form, advertising, analytics, or tracking scripts from Silent Mugen. If you follow an external link or send an email, the destination or mail provider handles that request under its own policies. When the site is hosted on GitHub Pages, GitHub may process technical request data such as your IP address. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a> for details.</p>
+      </article>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner"><span>Silent Mugen</span><a href="mailto:silentmugen.support@gmail.com">silentmugen.support@gmail.com</a></div>
+  </footer>
+</body>
+</html>
